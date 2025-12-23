@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Img to Text Converter</title>
+    <!-- css file link -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- tesseract cdn link -->
+    <!-- v5 -->
+    <script src='https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js'></script>
+</head>
+
+<body>
+    <div class="parentDiv">
+        <div class="childDiv">
+            <input type="file" accept="image/*" id="imageInput">
+            <button onclick="extractText()" id="btn">Extract Text</button>
+        </div>
+        <div id="output"> </div>
+
+        <script src="script/script.js"></script>
+    </div>
+</body>
+
+</html>

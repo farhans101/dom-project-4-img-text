@@ -1,0 +1,39 @@
+#output {
+    background-color: yellow;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 10px;
+    font-size: 20px;
+
+}
+
+#imageInput {
+    background-color: green;
+    font-size: 20px;
+    color: white;
+    padding: 10px 20px;
+}
+
+#btn {
+    background-color: red;
+    font-size: 20px;
+    border-radius: 10px;
+    border: none;
+    padding: 10px 20px;
+}
+
+#btn:hover {
+    background-color: rgb(138, 4, 4);
+    cursor: pointer;
+    color: white;
+}
+
+.parentDiv {
+    width: 800px;
+    border: 2px solid black;
+}
+
+.childDiv {
+    display: flex;
+    justify-content: space-between;
+}
